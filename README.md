@@ -1,4 +1,4 @@
-## CS 300: Data Structures and Algorithms Reflection
+## CS 300: Reflection
 
 ### What was the problem you were solving?
 The goal was to build an advising tool for ABCU's Computer Science program that loads course data from a CSV file, validates prerequisites, prints the catalog in alphanumeric order, and supports fast lookups of course details and prerequisites.
